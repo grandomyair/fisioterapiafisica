@@ -1,0 +1,17 @@
+
+        /* Estilos para el botón "Menú Principal" */
+a.menu-button {
+    display: inline-block;       /* que se comporte como botón */
+    background-color: #16a34a;   /* verde Tailwind bg-green-700 */
+    color: white;                /* texto blanco */
+    font-weight: bold;
+    padding: 0.5rem 1rem;        /* py-2 px-4 */
+    border-radius: 0.375rem;     /* rounded */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2); /* shadow */
+    text-decoration: none;       /* quitar subrayado */
+    transition: background-color 0.3s ease;
+}
+
+a.menu-button:hover {
+    background-color: #166534;   /* verde más oscuro hover */
+}
